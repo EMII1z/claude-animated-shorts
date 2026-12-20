@@ -112,5 +112,3 @@ jobs:
           name: final-video
           path: out/${{ inputs.output_name }}
           if-no-files-found: error
-" instructions">
-Create GitHub Actions workflow for parallel render and merge.
