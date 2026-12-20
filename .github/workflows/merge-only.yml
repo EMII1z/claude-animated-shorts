@@ -1,0 +1,60 @@
+name: Merge only
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run id of Render short with green blocks"
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  merge:
+    name: Merge, scale to 2K and mux audio
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Download fragments
+        uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: fragments
+
+      - name: Concatenate fragments in order
+        run: |
+          set -e
+          mkdir -p out flat_frags
+          for i in $(seq 0 8); do
+            f="$(find fragments -type f -name "fragment_${i}.mp4" -print -quit)"
+            test -n "$f"
+            cp "$f" "flat_frags/fragment_${i}.mp4"
+          done
+          : > concat.txt
+          for i in $(seq 0 8); do
+            echo "file 'flat_frags/fragment_${i}.mp4'" >> concat.txt
+          done
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c copy out/concat.mp4
+
+      - name: Scale to 2K and mux voice audio
+        run: |
+          set -e
+          VOICE="$(find voice -type f \( -name '*.wav' -o -name '*.mp3' -o -name '*.m4a' \) | sort | head -n 1)"
+          test -n "$VOICE"
+          ffmpeg -y -i out/concat.mp4 -i "$VOICE" -vf "scale=1440:2560:flags=lanczos" -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -map 0:v:0 -map 1:a:0 out/emu-war-2K.mp4
+
+      - name: Upload final video
+        uses: actions/upload-artifact@v4
+        with:
+          name: emu-war-2K
+          path: out/emu-war-2K.mp4
+          if-no-files-found: error
