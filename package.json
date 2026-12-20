@@ -1,0 +1,26 @@
+{
+  "name": "emu-war-short",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "stills": "node scripts/stills.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.1.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "postprocessing": "6.37.6",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.550",
+    "three": "0.176.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/three": "0.176.0",
+    "typescript": "5.8.3"
+  }
+}

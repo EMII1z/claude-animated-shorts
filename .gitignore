@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# build / render outputs
+out/
+tmp/
+*.mp4
+*.webm
+*.mov
+
+# env / secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.token
+
+# caches
+.cache/
+.remotion/
+*.log
+.DS_Store
+Thumbs.db
+
+# freebuff local
+.freebuff/
+" instructions">
+Create .gitignore excluding secrets, deps, outputs and caches.

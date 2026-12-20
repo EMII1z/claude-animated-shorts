@@ -1,0 +1,116 @@
+name: Render short
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Remotion composition id"
+        required: true
+        default: "EmuShort"
+        type: string
+      total_frames:
+        description: "Total frames to render"
+        required: true
+        default: 1800
+        type: number
+      output_name:
+        description: "Final output file name"
+        required: true
+        default: "emu-war-2K.mp4"
+        type: string
+
+jobs:
+  render:
+    name: Render block ${{ matrix.block }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Render fragment (muted)
+        env:
+          BLOCK: ${{ matrix.block }}
+          TOTAL: ${{ inputs.total_frames }}
+          COMP: ${{ inputs.composition }}
+        run: |
+          set -e
+          BS=$((TOTAL / 9))
+          START=$((BLOCK * BS))
+          END=$((START + BS - 1))
+          mkdir -p out
+          npx remotion render src/index.ts "$COMP" "out/fragment_${BLOCK}.mp4" \
+            --codec h264 --crf 16 --frames="${START}-${END}" --muted \
+            --gl=swangle --concurrency=2 --timeout=120000
+
+      - name: Upload fragment
+        uses: actions/upload-artifact@v4
+        with:
+          name: fragment-${{ matrix.block }}
+          path: out/fragment_${{ matrix.block }}.mp4
+          if-no-files-found: error
+
+  merge:
+    name: Merge, scale to 2K and mux audio
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Download fragments
+        uses: actions/download-artifact@v4
+        with:
+          path: fragments
+          pattern: fragment-*
+          merge-multiple: true
+
+      - name: Concatenate fragments in order
+        run: |
+          set -e
+          ls -la fragments
+          : > concat.txt
+          for i in $(seq 0 8); do
+            echo "file 'fragments/fragment_${i}.mp4'" >> concat.txt
+          done
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c copy out/concat.mp4
+
+      - name: Scale to 2K and mux voice audio
+        env:
+          OUT: ${{ inputs.output_name }}
+        run: |
+          set -e
+          mkdir -p out
+          ffmpeg -y -i out/concat.mp4 -i voice/voice.wav \
+            -vf "scale=1440:2560" \
+            -c:v libx264 -crf 16 -preset medium \
+            -c:a aac -b:a 192k \
+            -map 0:v:0 -map 1:a:0 -shortest \
+            "out/${OUT}"
+
+      - name: Upload final video
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: out/${{ inputs.output_name }}
+          if-no-files-found: error
+" instructions">
+Create GitHub Actions workflow for parallel render and merge.

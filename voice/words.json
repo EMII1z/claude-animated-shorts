@@ -1,0 +1,1339 @@
+[
+ {
+  "w": "Mil",
+  "raw": "Mil",
+  "s": 0.45,
+  "e": 0.652,
+  "chunk": 1
+ },
+ {
+  "w": "novecientos",
+  "raw": "novecientos",
+  "s": 0.652,
+  "e": 1.213,
+  "chunk": 1
+ },
+ {
+  "w": "treinta",
+  "raw": "treinta",
+  "s": 1.213,
+  "e": 1.595,
+  "chunk": 1
+ },
+ {
+  "w": "y",
+  "raw": "y",
+  "s": 1.595,
+  "e": 1.707,
+  "chunk": 1
+ },
+ {
+  "w": "dos",
+  "raw": "dos.",
+  "s": 1.707,
+  "e": 2.053,
+  "chunk": 1
+ },
+ {
+  "w": "Campion",
+  "raw": "Campion,",
+  "s": 2.053,
+  "e": 2.534,
+  "chunk": 1
+ },
+ {
+  "w": "Australia",
+  "raw": "Australia.",
+  "s": 2.534,
+  "e": 3.149,
+  "chunk": 1
+ },
+ {
+  "w": "El",
+  "raw": "El",
+  "s": 3.149,
+  "e": 3.306,
+  "chunk": 1
+ },
+ {
+  "w": "ejército",
+  "raw": "ejército",
+  "s": 3.306,
+  "e": 3.733,
+  "chunk": 1
+ },
+ {
+  "w": "australiano",
+  "raw": "australiano",
+  "s": 3.733,
+  "e": 4.294,
+  "chunk": 1
+ },
+ {
+  "w": "le",
+  "raw": "le",
+  "s": 4.294,
+  "e": 4.451,
+  "chunk": 1
+ },
+ {
+  "w": "declara",
+  "raw": "declara",
+  "s": 4.451,
+  "e": 4.833,
+  "chunk": 1
+ },
+ {
+  "w": "la",
+  "raw": "la",
+  "s": 4.833,
+  "e": 4.99,
+  "chunk": 1
+ },
+ {
+  "w": "guerra",
+  "raw": "guerra...",
+  "s": 4.99,
+  "e": 5.605,
+  "chunk": 1
+ },
+ {
+  "w": "a",
+  "raw": "¡a",
+  "s": 5.605,
+  "e": 5.717,
+  "chunk": 1
+ },
+ {
+  "w": "unos",
+  "raw": "unos",
+  "s": 5.717,
+  "e": 5.964,
+  "chunk": 1
+ },
+ {
+  "w": "pájaros",
+  "raw": "pájaros!",
+  "s": 5.964,
+  "e": 6.49,
+  "chunk": 1
+ },
+ {
+  "w": "Y",
+  "raw": "Y",
+  "s": 6.49,
+  "e": 6.602,
+  "chunk": 1
+ },
+ {
+  "w": "pierde",
+  "raw": "pierde.",
+  "s": 6.602,
+  "e": 7.083,
+  "chunk": 1
+ },
+ {
+  "w": "La",
+  "raw": "La",
+  "s": 7.583,
+  "e": 7.732,
+  "chunk": 2
+ },
+ {
+  "w": "cosa",
+  "raw": "cosa",
+  "s": 7.732,
+  "e": 7.967,
+  "chunk": 2
+ },
+ {
+  "w": "empieza",
+  "raw": "empieza",
+  "s": 7.967,
+  "e": 8.33,
+  "chunk": 2
+ },
+ {
+  "w": "en",
+  "raw": "en",
+  "s": 8.33,
+  "e": 8.479,
+  "chunk": 2
+ },
+ {
+  "w": "serio",
+  "raw": "serio:",
+  "s": 8.479,
+  "e": 8.851,
+  "chunk": 2
+ },
+ {
+  "w": "dos",
+  "raw": "dos",
+  "s": 8.851,
+  "e": 9.043,
+  "chunk": 2
+ },
+ {
+  "w": "soldados",
+  "raw": "soldados,",
+  "s": 9.043,
+  "e": 9.542,
+  "chunk": 2
+ },
+ {
+  "w": "dos",
+  "raw": "dos",
+  "s": 9.542,
+  "e": 9.734,
+  "chunk": 2
+ },
+ {
+  "w": "ametralladoras",
+  "raw": "ametralladoras",
+  "s": 9.734,
+  "e": 10.396,
+  "chunk": 2
+ },
+ {
+  "w": "Lewis",
+  "raw": "Lewis",
+  "s": 10.396,
+  "e": 10.673,
+  "chunk": 2
+ },
+ {
+  "w": "y",
+  "raw": "y",
+  "s": 10.673,
+  "e": 10.78,
+  "chunk": 2
+ },
+ {
+  "w": "diez",
+  "raw": "diez",
+  "s": 10.78,
+  "e": 11.015,
+  "chunk": 2
+ },
+ {
+  "w": "mil",
+  "raw": "mil",
+  "s": 11.015,
+  "e": 11.207,
+  "chunk": 2
+ },
+ {
+  "w": "balas",
+  "raw": "balas.",
+  "s": 11.207,
+  "e": 11.621,
+  "chunk": 2
+ },
+ {
+  "w": "Del",
+  "raw": "Del",
+  "s": 11.621,
+  "e": 11.813,
+  "chunk": 2
+ },
+ {
+  "w": "otro",
+  "raw": "otro",
+  "s": 11.813,
+  "e": 12.048,
+  "chunk": 2
+ },
+ {
+  "w": "lado",
+  "raw": "lado:",
+  "s": 12.048,
+  "e": 12.377,
+  "chunk": 2
+ },
+ {
+  "w": "veinte",
+  "raw": "veinte",
+  "s": 12.377,
+  "e": 12.697,
+  "chunk": 2
+ },
+ {
+  "w": "mil",
+  "raw": "mil",
+  "s": 12.697,
+  "e": 12.889,
+  "chunk": 2
+ },
+ {
+  "w": "emús",
+  "raw": "emús",
+  "s": 12.889,
+  "e": 13.124,
+  "chunk": 2
+ },
+ {
+  "w": "que",
+  "raw": "que",
+  "s": 13.124,
+  "e": 13.316,
+  "chunk": 2
+ },
+ {
+  "w": "se",
+  "raw": "se",
+  "s": 13.316,
+  "e": 13.466,
+  "chunk": 2
+ },
+ {
+  "w": "comen",
+  "raw": "comen",
+  "s": 13.466,
+  "e": 13.743,
+  "chunk": 2
+ },
+ {
+  "w": "la",
+  "raw": "la",
+  "s": 13.743,
+  "e": 13.892,
+  "chunk": 2
+ },
+ {
+  "w": "cosecha",
+  "raw": "cosecha",
+  "s": 13.892,
+  "e": 14.255,
+  "chunk": 2
+ },
+ {
+  "w": "de",
+  "raw": "de",
+  "s": 14.255,
+  "e": 14.405,
+  "chunk": 2
+ },
+ {
+  "w": "trigo",
+  "raw": "trigo.",
+  "s": 14.405,
+  "e": 14.819,
+  "chunk": 2
+ },
+ {
+  "w": "Parece",
+  "raw": "Parece",
+  "s": 14.819,
+  "e": 15.139,
+  "chunk": 2
+ },
+ {
+  "w": "una",
+  "raw": "una",
+  "s": 15.139,
+  "e": 15.331,
+  "chunk": 2
+ },
+ {
+  "w": "masacre",
+  "raw": "masacre.",
+  "s": 15.331,
+  "e": 15.831,
+  "chunk": 2
+ },
+ {
+  "w": "Pero",
+  "raw": "Pero",
+  "s": 16.381,
+  "e": 16.615,
+  "chunk": 3
+ },
+ {
+  "w": "el",
+  "raw": "el",
+  "s": 16.615,
+  "e": 16.765,
+  "chunk": 3
+ },
+ {
+  "w": "emú",
+  "raw": "emú",
+  "s": 16.765,
+  "e": 16.957,
+  "chunk": 3
+ },
+ {
+  "w": "corre",
+  "raw": "corre",
+  "s": 16.957,
+  "e": 17.234,
+  "chunk": 3
+ },
+ {
+  "w": "a",
+  "raw": "a",
+  "s": 17.234,
+  "e": 17.34,
+  "chunk": 3
+ },
+ {
+  "w": "cincuenta",
+  "raw": "cincuenta",
+  "s": 17.34,
+  "e": 17.788,
+  "chunk": 3
+ },
+ {
+  "w": "kilómetros",
+  "raw": "kilómetros",
+  "s": 17.788,
+  "e": 18.279,
+  "chunk": 3
+ },
+ {
+  "w": "por",
+  "raw": "por",
+  "s": 18.279,
+  "e": 18.471,
+  "chunk": 3
+ },
+ {
+  "w": "hora",
+  "raw": "hora,",
+  "s": 18.471,
+  "e": 18.799,
+  "chunk": 3
+ },
+ {
+  "w": "y",
+  "raw": "y",
+  "s": 18.799,
+  "e": 18.906,
+  "chunk": 3
+ },
+ {
+  "w": "cuando",
+  "raw": "cuando",
+  "s": 18.906,
+  "e": 19.226,
+  "chunk": 3
+ },
+ {
+  "w": "suena",
+  "raw": "suena",
+  "s": 19.226,
+  "e": 19.503,
+  "chunk": 3
+ },
+ {
+  "w": "el",
+  "raw": "el",
+  "s": 19.503,
+  "e": 19.652,
+  "chunk": 3
+ },
+ {
+  "w": "primer",
+  "raw": "primer",
+  "s": 19.652,
+  "e": 19.972,
+  "chunk": 3
+ },
+ {
+  "w": "disparo",
+  "raw": "disparo,",
+  "s": 19.972,
+  "e": 20.429,
+  "chunk": 3
+ },
+ {
+  "w": "se",
+  "raw": "se",
+  "s": 20.429,
+  "e": 20.578,
+  "chunk": 3
+ },
+ {
+  "w": "reparte",
+  "raw": "reparte",
+  "s": 20.578,
+  "e": 20.941,
+  "chunk": 3
+ },
+ {
+  "w": "en",
+  "raw": "en",
+  "s": 20.941,
+  "e": 21.09,
+  "chunk": 3
+ },
+ {
+  "w": "todas",
+  "raw": "todas",
+  "s": 21.09,
+  "e": 21.367,
+  "chunk": 3
+ },
+ {
+  "w": "direcciones",
+  "raw": "direcciones.",
+  "s": 21.367,
+  "e": 22.037,
+  "chunk": 3
+ },
+ {
+  "w": "Las",
+  "raw": "Las",
+  "s": 22.037,
+  "e": 22.229,
+  "chunk": 3
+ },
+ {
+  "w": "balas",
+  "raw": "balas",
+  "s": 22.229,
+  "e": 22.506,
+  "chunk": 3
+ },
+ {
+  "w": "se",
+  "raw": "se",
+  "s": 22.506,
+  "e": 22.655,
+  "chunk": 3
+ },
+ {
+  "w": "acaban",
+  "raw": "acaban.",
+  "s": 22.655,
+  "e": 23.112,
+  "chunk": 3
+ },
+ {
+  "w": "Los",
+  "raw": "Los",
+  "s": 23.112,
+  "e": 23.304,
+  "chunk": 3
+ },
+ {
+  "w": "pájaros",
+  "raw": "pájaros,",
+  "s": 23.304,
+  "e": 23.76,
+  "chunk": 3
+ },
+ {
+  "w": "no",
+  "raw": "no.",
+  "s": 23.76,
+  "e": 24.046,
+  "chunk": 3
+ },
+ {
+  "w": "El",
+  "raw": "El",
+  "s": 24.046,
+  "e": 24.195,
+  "chunk": 3
+ },
+ {
+  "w": "primer",
+  "raw": "primer",
+  "s": 24.195,
+  "e": 24.515,
+  "chunk": 3
+ },
+ {
+  "w": "día",
+  "raw": "día:",
+  "s": 24.515,
+  "e": 24.801,
+  "chunk": 3
+ },
+ {
+  "w": "doce",
+  "raw": "doce",
+  "s": 24.801,
+  "e": 25.036,
+  "chunk": 3
+ },
+ {
+  "w": "emús",
+  "raw": "emús.",
+  "s": 25.036,
+  "e": 25.407,
+  "chunk": 3
+ },
+ {
+  "w": "Doce",
+  "raw": "¡Doce!",
+  "s": 25.407,
+  "e": 25.778,
+  "chunk": 3
+ },
+ {
+  "w": "Y",
+  "raw": "¿Y",
+  "s": 26.228,
+  "e": 26.329,
+  "chunk": 4
+ },
+ {
+  "w": "si",
+  "raw": "si",
+  "s": 26.329,
+  "e": 26.47,
+  "chunk": 4
+ },
+ {
+  "w": "ponemos",
+  "raw": "ponemos",
+  "s": 26.47,
+  "e": 26.814,
+  "chunk": 4
+ },
+ {
+  "w": "la",
+  "raw": "la",
+  "s": 26.814,
+  "e": 26.956,
+  "chunk": 4
+ },
+ {
+  "w": "ametralladora",
+  "raw": "ametralladora",
+  "s": 26.956,
+  "e": 27.542,
+  "chunk": 4
+ },
+ {
+  "w": "sobre",
+  "raw": "sobre",
+  "s": 27.542,
+  "e": 27.805,
+  "chunk": 4
+ },
+ {
+  "w": "un",
+  "raw": "un",
+  "s": 27.805,
+  "e": 27.947,
+  "chunk": 4
+ },
+ {
+  "w": "camión",
+  "raw": "camión?",
+  "s": 27.947,
+  "e": 28.379,
+  "chunk": 4
+ },
+ {
+  "w": "Genial",
+  "raw": "Genial...",
+  "s": 28.379,
+  "e": 28.933,
+  "chunk": 4
+ },
+ {
+  "w": "salvo",
+  "raw": "salvo",
+  "s": 28.933,
+  "e": 29.196,
+  "chunk": 4
+ },
+ {
+  "w": "que",
+  "raw": "que",
+  "s": 29.196,
+  "e": 29.378,
+  "chunk": 4
+ },
+ {
+  "w": "el",
+  "raw": "el",
+  "s": 29.378,
+  "e": 29.52,
+  "chunk": 4
+ },
+ {
+  "w": "camión",
+  "raw": "camión",
+  "s": 29.52,
+  "e": 29.823,
+  "chunk": 4
+ },
+ {
+  "w": "no",
+  "raw": "no",
+  "s": 29.823,
+  "e": 29.965,
+  "chunk": 4
+ },
+ {
+  "w": "alcanza",
+  "raw": "alcanza",
+  "s": 29.965,
+  "e": 30.309,
+  "chunk": 4
+ },
+ {
+  "w": "al",
+  "raw": "al",
+  "s": 30.309,
+  "e": 30.45,
+  "chunk": 4
+ },
+ {
+  "w": "emú",
+  "raw": "emú,",
+  "s": 30.45,
+  "e": 30.721,
+  "chunk": 4
+ },
+ {
+  "w": "y",
+  "raw": "y",
+  "s": 30.721,
+  "e": 30.822,
+  "chunk": 4
+ },
+ {
+  "w": "el",
+  "raw": "el",
+  "s": 30.822,
+  "e": 30.964,
+  "chunk": 4
+ },
+ {
+  "w": "tirador",
+  "raw": "tirador",
+  "s": 30.964,
+  "e": 31.307,
+  "chunk": 4
+ },
+ {
+  "w": "no",
+  "raw": "no",
+  "s": 31.307,
+  "e": 31.449,
+  "chunk": 4
+ },
+ {
+  "w": "consigue",
+  "raw": "consigue",
+  "s": 31.449,
+  "e": 31.833,
+  "chunk": 4
+ },
+ {
+  "w": "apuntar",
+  "raw": "apuntar.",
+  "s": 31.833,
+  "e": 32.306,
+  "chunk": 4
+ },
+ {
+  "w": "En",
+  "raw": "En",
+  "s": 32.306,
+  "e": 32.448,
+  "chunk": 4
+ },
+ {
+  "w": "seis",
+  "raw": "seis",
+  "s": 32.448,
+  "e": 32.67,
+  "chunk": 4
+ },
+ {
+  "w": "días",
+  "raw": "días:",
+  "s": 32.67,
+  "e": 32.982,
+  "chunk": 4
+ },
+ {
+  "w": "dos",
+  "raw": "dos",
+  "s": 32.982,
+  "e": 33.164,
+  "chunk": 4
+ },
+ {
+  "w": "mil",
+  "raw": "mil",
+  "s": 33.164,
+  "e": 33.346,
+  "chunk": 4
+ },
+ {
+  "w": "quinientas",
+  "raw": "quinientas",
+  "s": 33.346,
+  "e": 33.811,
+  "chunk": 4
+ },
+ {
+  "w": "balas",
+  "raw": "balas",
+  "s": 33.811,
+  "e": 34.074,
+  "chunk": 4
+ },
+ {
+  "w": "para",
+  "raw": "para",
+  "s": 34.074,
+  "e": 34.296,
+  "chunk": 4
+ },
+ {
+  "w": "cincuenta",
+  "raw": "cincuenta",
+  "s": 34.296,
+  "e": 34.721,
+  "chunk": 4
+ },
+ {
+  "w": "aves",
+  "raw": "aves.",
+  "s": 34.721,
+  "e": 35.073,
+  "chunk": 4
+ },
+ {
+  "w": "La",
+  "raw": "La",
+  "s": 35.073,
+  "e": 35.214,
+  "chunk": 4
+ },
+ {
+  "w": "ametralladora",
+  "raw": "ametralladora",
+  "s": 35.214,
+  "e": 35.801,
+  "chunk": 4
+ },
+ {
+  "w": "se",
+  "raw": "se",
+  "s": 35.801,
+  "e": 35.942,
+  "chunk": 4
+ },
+ {
+  "w": "encasquilla",
+  "raw": "encasquilla",
+  "s": 35.942,
+  "e": 36.448,
+  "chunk": 4
+ },
+ {
+  "w": "más",
+  "raw": "más",
+  "s": 36.448,
+  "e": 36.63,
+  "chunk": 4
+ },
+ {
+  "w": "que",
+  "raw": "que",
+  "s": 36.63,
+  "e": 36.812,
+  "chunk": 4
+ },
+ {
+  "w": "el",
+  "raw": "el",
+  "s": 36.812,
+  "e": 36.953,
+  "chunk": 4
+ },
+ {
+  "w": "enemigo",
+  "raw": "enemigo.",
+  "s": 36.953,
+  "e": 37.426,
+  "chunk": 4
+ },
+ {
+  "w": "El",
+  "raw": "El",
+  "s": 37.926,
+  "e": 38.078,
+  "chunk": 5
+ },
+ {
+  "w": "ejército",
+  "raw": "ejército",
+  "s": 38.078,
+  "e": 38.49,
+  "chunk": 5
+ },
+ {
+  "w": "se",
+  "raw": "se",
+  "s": 38.49,
+  "e": 38.642,
+  "chunk": 5
+ },
+ {
+  "w": "retira",
+  "raw": "retira.",
+  "s": 38.642,
+  "e": 39.105,
+  "chunk": 5
+ },
+ {
+  "w": "Los",
+  "raw": "Los",
+  "s": 39.105,
+  "e": 39.3,
+  "chunk": 5
+ },
+ {
+  "w": "emús",
+  "raw": "emús",
+  "s": 39.3,
+  "e": 39.539,
+  "chunk": 5
+ },
+ {
+  "w": "celebran",
+  "raw": "celebran.",
+  "s": 39.539,
+  "e": 40.089,
+  "chunk": 5
+ },
+ {
+  "w": "El",
+  "raw": "El",
+  "s": 40.089,
+  "e": 40.241,
+  "chunk": 5
+ },
+ {
+  "w": "mayor",
+  "raw": "mayor",
+  "s": 40.241,
+  "e": 40.522,
+  "chunk": 5
+ },
+ {
+  "w": "Meredith",
+  "raw": "Meredith",
+  "s": 40.522,
+  "e": 40.934,
+  "chunk": 5
+ },
+ {
+  "w": "lo",
+  "raw": "lo",
+  "s": 40.934,
+  "e": 41.086,
+  "chunk": 5
+ },
+ {
+  "w": "intenta",
+  "raw": "intenta",
+  "s": 41.086,
+  "e": 41.454,
+  "chunk": 5
+ },
+ {
+  "w": "una",
+  "raw": "una",
+  "s": 41.454,
+  "e": 41.649,
+  "chunk": 5
+ },
+ {
+  "w": "vez",
+  "raw": "vez",
+  "s": 41.649,
+  "e": 41.844,
+  "chunk": 5
+ },
+ {
+  "w": "más",
+  "raw": "más",
+  "s": 41.844,
+  "e": 42.039,
+  "chunk": 5
+ },
+ {
+  "w": "y",
+  "raw": "y",
+  "s": 42.039,
+  "e": 42.148,
+  "chunk": 5
+ },
+ {
+  "w": "lo",
+  "raw": "lo",
+  "s": 42.148,
+  "e": 42.299,
+  "chunk": 5
+ },
+ {
+  "w": "remata",
+  "raw": "remata:",
+  "s": 42.299,
+  "e": 42.72,
+  "chunk": 5
+ },
+ {
+  "w": "novecientos",
+  "raw": "novecientos",
+  "s": 42.72,
+  "e": 43.261,
+  "chunk": 5
+ },
+ {
+  "w": "ochenta",
+  "raw": "ochenta",
+  "s": 43.261,
+  "e": 43.63,
+  "chunk": 5
+ },
+ {
+  "w": "y",
+  "raw": "y",
+  "s": 43.63,
+  "e": 43.738,
+  "chunk": 5
+ },
+ {
+  "w": "seis",
+  "raw": "seis",
+  "s": 43.738,
+  "e": 43.976,
+  "chunk": 5
+ },
+ {
+  "w": "emús",
+  "raw": "emús",
+  "s": 43.976,
+  "e": 44.215,
+  "chunk": 5
+ },
+ {
+  "w": "con",
+  "raw": "con",
+  "s": 44.215,
+  "e": 44.41,
+  "chunk": 5
+ },
+ {
+  "w": "nueve",
+  "raw": "nueve",
+  "s": 44.41,
+  "e": 44.691,
+  "chunk": 5
+ },
+ {
+  "w": "mil",
+  "raw": "mil",
+  "s": 44.691,
+  "e": 44.886,
+  "chunk": 5
+ },
+ {
+  "w": "ochocientos",
+  "raw": "ochocientos",
+  "s": 44.886,
+  "e": 45.428,
+  "chunk": 5
+ },
+ {
+  "w": "sesenta",
+  "raw": "sesenta",
+  "s": 45.428,
+  "e": 45.797,
+  "chunk": 5
+ },
+ {
+  "w": "disparos",
+  "raw": "disparos.",
+  "s": 45.797,
+  "e": 46.347,
+  "chunk": 5
+ },
+ {
+  "w": "Diez",
+  "raw": "Diez",
+  "s": 46.347,
+  "e": 46.585,
+  "chunk": 5
+ },
+ {
+  "w": "balas",
+  "raw": "balas",
+  "s": 46.585,
+  "e": 46.867,
+  "chunk": 5
+ },
+ {
+  "w": "por",
+  "raw": "por",
+  "s": 46.867,
+  "e": 47.062,
+  "chunk": 5
+ },
+ {
+  "w": "pájaro",
+  "raw": "pájaro.",
+  "s": 47.062,
+  "e": 47.526,
+  "chunk": 5
+ },
+ {
+  "w": "Los",
+  "raw": "Los",
+  "s": 48.026,
+  "e": 48.221,
+  "chunk": 6
+ },
+ {
+  "w": "granjeros",
+  "raw": "granjeros",
+  "s": 48.221,
+  "e": 48.677,
+  "chunk": 6
+ },
+ {
+  "w": "recibieron",
+  "raw": "recibieron",
+  "s": 48.677,
+  "e": 49.177,
+  "chunk": 6
+ },
+ {
+  "w": "la",
+  "raw": "la",
+  "s": 49.177,
+  "e": 49.329,
+  "chunk": 6
+ },
+ {
+  "w": "lección",
+  "raw": "lección:",
+  "s": 49.329,
+  "e": 49.794,
+  "chunk": 6
+ },
+ {
+  "w": "mejor",
+  "raw": "mejor",
+  "s": 49.794,
+  "e": 50.076,
+  "chunk": 6
+ },
+ {
+  "w": "una",
+  "raw": "una",
+  "s": 50.076,
+  "e": 50.272,
+  "chunk": 6
+ },
+ {
+  "w": "cerca",
+  "raw": "cerca",
+  "s": 50.272,
+  "e": 50.554,
+  "chunk": 6
+ },
+ {
+  "w": "alta",
+  "raw": "alta",
+  "s": 50.554,
+  "e": 50.793,
+  "chunk": 6
+ },
+ {
+  "w": "y",
+  "raw": "y",
+  "s": 50.793,
+  "e": 50.901,
+  "chunk": 6
+ },
+ {
+  "w": "una",
+  "raw": "una",
+  "s": 50.901,
+  "e": 51.097,
+  "chunk": 6
+ },
+ {
+  "w": "recompensa",
+  "raw": "recompensa.",
+  "s": 51.097,
+  "e": 51.735,
+  "chunk": 6
+ },
+ {
+  "w": "Y",
+  "raw": "Y",
+  "s": 52.235,
+  "e": 52.344,
+  "chunk": 7
+ },
+ {
+  "w": "así",
+  "raw": "así",
+  "s": 52.344,
+  "e": 52.54,
+  "chunk": 7
+ },
+ {
+  "w": "terminó",
+  "raw": "terminó",
+  "s": 52.54,
+  "e": 52.91,
+  "chunk": 7
+ },
+ {
+  "w": "la",
+  "raw": "la",
+  "s": 52.91,
+  "e": 53.062,
+  "chunk": 7
+ },
+ {
+  "w": "Guerra",
+  "raw": "Guerra",
+  "s": 53.062,
+  "e": 53.389,
+  "chunk": 7
+ },
+ {
+  "w": "del",
+  "raw": "del",
+  "s": 53.389,
+  "e": 53.585,
+  "chunk": 7
+ },
+ {
+  "w": "Emú",
+  "raw": "Emú:",
+  "s": 53.585,
+  "e": 53.876,
+  "chunk": 7
+ },
+ {
+  "w": "un",
+  "raw": "un",
+  "s": 53.876,
+  "e": 54.029,
+  "chunk": 7
+ },
+ {
+  "w": "ejército",
+  "raw": "ejército",
+  "s": 54.029,
+  "e": 54.442,
+  "chunk": 7
+ },
+ {
+  "w": "con",
+  "raw": "con",
+  "s": 54.442,
+  "e": 54.638,
+  "chunk": 7
+ },
+ {
+  "w": "ametralladoras",
+  "raw": "ametralladoras,",
+  "s": 54.638,
+  "e": 55.408,
+  "chunk": 7
+ },
+ {
+  "w": "derrotado",
+  "raw": "derrotado",
+  "s": 55.408,
+  "e": 55.865,
+  "chunk": 7
+ },
+ {
+  "w": "por",
+  "raw": "por",
+  "s": 55.865,
+  "e": 56.061,
+  "chunk": 7
+ },
+ {
+  "w": "aves",
+  "raw": "aves",
+  "s": 56.061,
+  "e": 56.301,
+  "chunk": 7
+ },
+ {
+  "w": "que",
+  "raw": "que",
+  "s": 56.301,
+  "e": 56.497,
+  "chunk": 7
+ },
+ {
+  "w": "no",
+  "raw": "no",
+  "s": 56.497,
+  "e": 56.649,
+  "chunk": 7
+ },
+ {
+  "w": "pueden",
+  "raw": "pueden",
+  "s": 56.649,
+  "e": 56.975,
+  "chunk": 7
+ },
+ {
+  "w": "volar",
+  "raw": "volar.",
+  "s": 56.975,
+  "e": 57.398,
+  "chunk": 7
+ },
+ {
+  "w": "Eso",
+  "raw": "Eso",
+  "s": 57.398,
+  "e": 57.593,
+  "chunk": 7
+ },
+ {
+  "w": "sí",
+  "raw": "sí:",
+  "s": 57.593,
+  "e": 57.841,
+  "chunk": 7
+ },
+ {
+  "w": "correr",
+  "raw": "correr,",
+  "s": 57.841,
+  "e": 58.264,
+  "chunk": 7
+ },
+ {
+  "w": "corren",
+  "raw": "corren",
+  "s": 58.264,
+  "e": 58.59,
+  "chunk": 7
+ },
+ {
+  "w": "muchísimo",
+  "raw": "muchísimo.",
+  "s": 58.59,
+  "e": 59.186,
+  "chunk": 7
+ }
+]
